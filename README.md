@@ -1,2 +1,2 @@
-# CLONE1
+# CLONE
 This is clone file
